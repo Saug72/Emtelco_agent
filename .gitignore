@@ -4,3 +4,51 @@
 
 # LangGraph
 .langgraph_api/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+virtualenv/
+
+# Environment variables
+.env
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Python distribution / packaging
+*.egg-info/
+dist/
+build/
+*.egg
+
+# pyenv
+.python-version
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# pytest
+.pytest_cache/
+__pycache__/
+
+# Logs
+*.log
+
+# Deliverables
+*.zip
+/AGENTS.md
